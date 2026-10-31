@@ -66,18 +66,6 @@ A collaborative workspace project focused on connecting developers and teams thr
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Anishkumar-45&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anishkumar-45&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
-
-</div>
-
----
-
 ## 🔥 Contribution Streak
 
 <div align="center">
